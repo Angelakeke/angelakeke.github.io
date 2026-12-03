@@ -220,6 +220,10 @@
       background: var(--teal-tint); text-decoration: none;
     }
 
+    .more-papers { margin-top: 20px; }
+    .more-papers summary { cursor: pointer; color: var(--teal-deep); font-weight: 600; padding: 10px 0; }
+    .more-papers summary:focus-visible { outline: 2px solid var(--teal); outline-offset: 2px; }
+
     /* ---------- Beyond research ---------- */
     .hobby-strip {
       margin-top: 18px; padding: 22px 24px;
@@ -267,7 +271,7 @@
       <div class="nav-links" id="navLinks">
         <a href="#about">About</a>
         <a href="#news">News</a>
-        <a href="#research">Research</a>
+        <a href="#research">Selected Papers</a>
         <a href="#beyond">Beyond</a>
         <a href="#contact">Contact</a>
       </div>
@@ -315,9 +319,9 @@
 
     <section id="research">
       <div class="section-head">
-        <h2>Research</h2>
+        <h2>Selected Papers</h2>
       </div>
-      <div class="footnote">* equal contribution &nbsp;·&nbsp; † corresponding author</div>
+      <div class="footnote">* equal contribution &nbsp;·&nbsp; † corresponding author &nbsp;·&nbsp; <a href="https://scholar.google.com/citations?user=yFSlxpwAAAAJ&amp;sortby=pubdate">Full list on Google Scholar</a></div>
 
       <!-- DeepRare -->
       <div class="pub">
@@ -332,15 +336,15 @@
             <span class="me">Weike Zhao*</span>,
             <a href="https://chaoyi-wu.github.io/">Chaoyi Wu*</a>,
             Yanjie Fan*,
-            <a href="https://xiaoman-zhang.github.io/">Xiaoman Zhang</a>,
             <a href="https://henrychur.github.io/">Pengcheng Qiu</a>,
-            Yuze Sun, Xiao Zhou, Yanfeng Wang,
+            <a href="https://xiaoman-zhang.github.io/">Xiaoman Zhang</a>,
+            Yuze Sun, Xiao Zhou, Shuju Zhang, Yu Peng, Yanfeng Wang, Xin Sun,
             <a href="https://annzhanglion.github.io/">Ya Zhang†</a>,
             <a href="https://www.shsmu.edu.cn/english/info/1285/2131.htm">Yongguo Yu†</a>,
             <a href="https://www.researchgate.net/profile/Kun-Sun-19">Kun Sun†</a>,
             <a href="https://weidixie.github.io/">Weidi Xie†</a>
           </div>
-          <p>We introduce DeepRare, the first rare disease diagnosis agentic system powered by a large language model (LLM), capable of processing heterogeneous clinical inputs.</p>
+          <p>DeepRare combines clinical notes, phenotype terms and genetic findings to rank possible rare disease diagnoses. Clinicians can trace each suggestion back to its supporting evidence.</p>
           <div class="media-links" aria-label="Featured media coverage">
             <span>Featured in</span>
             <a href="https://www.nature.com/articles/d41586-026-00290-9">Nature News &amp; Views</a>
@@ -350,139 +354,58 @@
         </div>
       </div>
 
-      <!-- RadA-BenchPlat -->
+      <!-- SPIDER -->
       <div class="pub">
-        <div class="pub-figure"><img src="images/RadABench.png" alt="RadA-BenchPlat benchmark overview" loading="lazy"></div>
+        <div class="pub-figure"><img src="images/spider.png" alt="SPIDER framework linking biomedical relations to evidence and study conditions" loading="lazy"></div>
         <div class="pub-body">
           <div class="pub-meta">
-            <span class="venue">EMNLP Main</span>
+            <span class="venue">bioRxiv preprint</span>
             <span class="year">2026</span>
           </div>
-          <a href="https://arxiv.org/pdf/2412.09529"><span class="pub-title">How Well Can Modern LLMs Act as Agent Cores in Radiology Environments?</span></a>
+          <a href="https://doi.org/10.64898/2026.11.11.765839"><span class="pub-title">SPIDER: Contextualizing Biomedical Knowledge for Evidence-Grounded Scientific Reasoning</span></a>
           <div class="authors">
-            <a href="https://qiaoyu-zheng.github.io/">Qiaoyu Zheng*</a>,
-            <a href="https://chaoyi-wu.github.io/">Chaoyi Wu*</a>,
-            <span class="me">Weike Zhao</span>,
-            <a href="https://henrychur.github.io/">Pengcheng Qiu</a>,
-            Lisong Dai,
-            <a href="https://annzhanglion.github.io/">Ya Zhang</a>,
-            <a href="https://mediabrain.sjtu.edu.cn/members/">Yanfeng Wang†</a>,
-            <a href="https://weidixie.github.io/">Weidi Xie†</a>
-          </div>
-          <p>We introduce RadA-BenchPlat, a two-layer benchmark for evaluating radiology agents in both synthetic and executable environments, revealing a persistent gap between idealized reasoning and real-world tool execution.</p>
-        </div>
-      </div>
-
-      <!-- MedSR-Copilot -->
-      <div class="pub">
-        <div class="pub-figure"><img src="images/MedSR.png" alt="MedSR-Copilot workflow" loading="lazy"></div>
-        <div class="pub-body">
-          <div class="pub-meta">
-            <span class="venue">medRxiv</span>
-            <span class="year">2026</span>
-          </div>
-          <a href="https://www.medrxiv.org/content/10.64898/2026.07.30.26359375v1"><span class="pub-title">A PRISMA-Aligned Agentic Framework for Medical Systematic Reviews and Evidence Synthesis</span></a>
-          <div class="authors">
-            Haoming Huang,
-            <a href="https://qiaoyu-zheng.github.io/">Qiaoyu Zheng</a>,
-            <a href="https://henrychur.github.io/">Pengcheng Qiu</a>,
-            <span class="me">Weike Zhao</span>,
-            <a href="https://annzhanglion.github.io/">Ya Zhang</a>,
-            <a href="https://weidixie.github.io/">Weidi Xie</a>,
-            <a href="https://mediabrain.sjtu.edu.cn/members/">Yanfeng Wang†</a>,
-            <a href="https://xiaoman-zhang.github.io/">Xiaoman Zhang†</a>,
-            <a href="https://chaoyi-wu.github.io/">Chaoyi Wu†</a>
-          </div>
-          <p>We introduce MedSR-Copilot, a PRISMA-aligned multi-agent framework that automates medical systematic reviews end-to-end—from literature retrieval and screening to risk-of-bias assessment and evidence synthesis—together with MedSR-Bench for end-to-end evaluation.</p>
-        </div>
-      </div>
-
-      <!-- Deep-DxSearch -->
-      <div class="pub">
-        <div class="pub-figure"><img src="images/rag.png" alt="Deep-DxSearch framework" loading="lazy"></div>
-        <div class="pub-body">
-          <div class="pub-meta">
-            <span class="venue">In Submission</span>
-            <span class="year">2026</span>
-          </div>
-          <a href="https://arxiv.org/pdf/2508.15746"><span class="pub-title">End-to-End Agentic RAG System Training for Traceable Diagnostic Reasoning</span></a>
-          <div class="authors">
-            <a href="https://github.com/qiaoyu-zheng/">Qiaoyu Zheng</a>,
-            Yuze Sun,
-            <a href="https://chaoyi-wu.github.io/">Chaoyi Wu</a>,
-            <span class="me">Weike Zhao</span>,
-            <a href="https://henrychur.github.io/">Pengcheng Qiu</a>,
-            <a href="https://www.shsmu.edu.cn/english/info/1285/2131.htm">Yongguo Yu</a>,
-            <a href="https://www.researchgate.net/profile/Kun-Sun-19">Kun Sun</a>,
-            Yanfeng Wang,
-            <a href="https://annzhanglion.github.io/">Ya Zhang†</a>,
-            <a href="https://weidixie.github.io/">Weidi Xie†</a>
-          </div>
-          <p>Deep-DxSearch is an end-to-end agentic RAG system trained with reinforcement learning for traceable diagnostic reasoning. Built on a large-scale medical retrieval corpus with tailored rewards, it consistently outperforms prompt-engineering and training-free RAG approaches — achieving substantial gains over GPT-4o, DeepSeek-R1, and other medical frameworks on both common and rare disease diagnosis.</p>
-        </div>
-      </div>
-
-      <!-- PhenoLIP -->
-      <div class="pub">
-        <div class="pub-figure"><img src="images/phenolip.png" alt="PhenoLIP model" loading="lazy"></div>
-        <div class="pub-body">
-          <div class="pub-meta">
-            <span class="venue">ECCV</span>
-            <span class="year">2026</span>
-          </div>
-          <a href="https://arxiv.org/abs/2602.06184"><span class="pub-title">PhenoLIP: Integrating Phenotype Ontology Knowledge into Medical Vision-Language Pretraining</span></a>
-          <div class="authors">
-            Cheng Liang,
-            <a href="https://chaoyi-wu.github.io/">Chaoyi Wu</a>,
-            <span class="me">Weike Zhao</span>,
-            <a href="https://annzhanglion.github.io/">Ya Zhang</a>,
-            Yanfeng Wang,
-            <a href="https://weidixie.github.io/">Weidi Xie†</a>
-          </div>
-          <p>PhenoLIP is a medical vision-language model that integrates structured phenotype knowledge to improve medical image analysis, leveraging PhenoKG — a new large-scale knowledge graph of 520K+ image–text pairs linked to 3,000+ phenotypes. On the PhenoBench benchmark, PhenoLIP significantly outperforms existing models.</p>
-        </div>
-      </div>
-
-      <!-- MedRBench -->
-      <div class="pub">
-        <div class="pub-figure"><img src="images/MedRBench.jpeg" alt="MedRBench evaluation" loading="lazy"></div>
-        <div class="pub-body">
-          <div class="pub-meta">
-            <span class="venue featured">Nature Communications</span>
-            <span class="year">2025</span>
-          </div>
-          <a href="https://arxiv.org/pdf/2503.04691"><span class="pub-title">Quantifying the Reasoning Abilities of LLMs on Real-world Clinical Cases</span></a>
-          <div class="authors">
-            <a href="https://henrychur.github.io/">Pengcheng Qiu*</a>,
-            <a href="https://chaoyi-wu.github.io/">Chaoyi Wu*</a>,
-            Shuyu Liu,
-            <span class="me">Weike Zhao</span>,
+            Mingfei Liu*,
+            <span class="me">Weike Zhao*</span>,
+            Jingyi Chen,
+            Xingran Quan,
+            Xinyi Wang,
+            Jinghao Feng,
+            Xiao Zhou,
+            Jiaxuan Han,
             <a href="https://annzhanglion.github.io/">Ya Zhang</a>,
             <a href="https://mediabrain.sjtu.edu.cn/members/">Yanfeng Wang</a>,
-            <a href="https://weidixie.github.io/">Weidi Xie†</a>
+            <a href="https://xiaoman-zhang.github.io/">Xiaoman Zhang</a>,
+            <a href="https://weidixie.github.io/">Weidi Xie</a>
           </div>
-          <p>We quantitatively evaluate the free-text reasoning abilities of state-of-the-art LLMs, such as DeepSeek-R1 and OpenAI o3-mini, on assessment recommendation, diagnostic decision, and treatment planning.</p>
+          <p>SPIDER links biomedical relationships to the studies that support them and records the conditions under which each finding holds.</p>
         </div>
       </div>
 
-      <!-- RaTEScore -->
+      <!-- ClinGeX -->
       <div class="pub">
-        <div class="pub-figure"><img src="./RaTEScore/resources/model.png" alt="RaTEScore metric" loading="lazy"></div>
+        <div class="pub-figure"><img src="images/clingex.png" alt="ClinGeX clinical genomics workflow and evaluation" loading="lazy"></div>
         <div class="pub-body">
           <div class="pub-meta">
-            <span class="venue">EMNLP Main</span>
-            <span class="year">2024</span>
+            <span class="venue">arXiv preprint</span>
+            <span class="year">2026</span>
           </div>
-          <a href="https://angelakeke.github.io/RaTEScore/"><span class="pub-title">RaTEScore: A Metric for Radiology Report Generation</span></a>
+          <a href="https://arxiv.org/abs/2610.40556"><span class="pub-title">Advancing Clinical Genomic Analysis with a Skill-Centred Agent</span></a>
           <div class="authors">
+            <a href="https://qiaoyu-zheng.github.io/">Qiaoyu Zheng</a>,
             <span class="me">Weike Zhao</span>,
-            <a href="https://chaoyi-wu.github.io/">Chaoyi Wu</a>,
+            Yanjie Fan,
+            Ye Cao,
+            Mengqi Jiang,
+            Xiao Zhou,
             <a href="https://xiaoman-zhang.github.io/">Xiaoman Zhang</a>,
-            <a href="https://annzhanglion.github.io/">Ya Zhang</a>,
-            <a href="https://mediabrain.sjtu.edu.cn/members/">Yanfeng Wang†</a>,
+            <a href="https://henrychur.github.io/">Pengcheng Qiu</a>,
+            <a href="https://www.shsmu.edu.cn/english/info/1285/2131.htm">Yongguo Yu</a>,
+            <a href="https://mediabrain.sjtu.edu.cn/members/">Yanfeng Wang</a>,
+            <a href="https://annzhanglion.github.io/">Ya Zhang†</a>,
+            <a href="https://chaoyi-wu.github.io/">Chaoyi Wu†</a>,
             <a href="https://weidixie.github.io/">Weidi Xie†</a>
           </div>
-          <p>RaTEScore is an entity-aware metric for assessing AI-generated medical reports. It emphasizes crucial medical entities such as diagnostic outcomes and anatomical details, is robust to complex medical synonyms, and is sensitive to negation — aligning more closely with human preference than existing metrics.</p>
+          <p>ClinGeX assembles 105 expert-curated analysis skills to help specialists interpret genomic variants in rare disease and molecular oncology.</p>
         </div>
       </div>
 
@@ -500,6 +423,7 @@
             <span class="me">Weike Zhao*</span>,
             <a href="https://chaoyi-wu.github.io/">Chaoyi Wu*</a>,
             <a href="https://xiaoman-zhang.github.io/">Xiaoman Zhang</a>,
+            Lisong Dai, Hengyu Guan, Yuehua Li,
             <a href="https://annzhanglion.github.io/">Ya Zhang</a>,
             <a href="https://mediabrain.sjtu.edu.cn/members/">Yanfeng Wang†</a>,
             <a href="https://weidixie.github.io/">Weidi Xie†</a>
@@ -508,30 +432,172 @@
         </div>
       </div>
 
-      <!-- GPT-4V -->
+      <!-- RaTEScore -->
       <div class="pub">
-        <div class="pub-figure"><img src="images/GPT4V_eval.png" alt="GPT-4V medical evaluation" loading="lazy"></div>
+        <div class="pub-figure"><img src="./RaTEScore/resources/model.png" alt="RaTEScore metric" loading="lazy"></div>
         <div class="pub-body">
           <div class="pub-meta">
-            <span class="venue">Technical Report</span>
-            <span class="year">2023</span>
+            <span class="venue">EMNLP Main</span>
+            <span class="year">2024</span>
           </div>
-          <a href="https://drive.google.com/file/d/1kPDWgwpv8XlLu5sBuO2mRyylp0PDD6j5/view"><span class="pub-title">Can GPT-4V(ision) Serve Medical Applications? Case Studies on GPT-4V for Multimodal Medical Diagnosis</span></a>
+          <a href="https://aclanthology.org/2024.emnlp-main.836/"><span class="pub-title">RaTEScore: A Metric for Radiology Report Generation</span></a>
           <div class="authors">
-            <a href="https://chaoyi-wu.github.io/">Chaoyi Wu*</a>,
-            Jiayu Lei*,
-            <a href="https://github.com/qiaoyu-zheng/">Qiaoyu Zheng*</a>,
-            <span class="me">Weike Zhao*</span>,
-            Weixiong Lin*,
-            <a href="https://xiaoman-zhang.github.io/">Xiaoman Zhang*</a>,
-            Xiao Zhou*, Ziheng Zhao*,
+            <span class="me">Weike Zhao</span>,
+            <a href="https://chaoyi-wu.github.io/">Chaoyi Wu</a>,
+            <a href="https://xiaoman-zhang.github.io/">Xiaoman Zhang</a>,
             <a href="https://annzhanglion.github.io/">Ya Zhang</a>,
-            <a href="https://mediabrain.sjtu.edu.cn/members/">Yanfeng Wang</a>,
+            <a href="https://mediabrain.sjtu.edu.cn/members/">Yanfeng Wang†</a>,
             <a href="https://weidixie.github.io/">Weidi Xie†</a>
           </div>
-          <p>We evaluate GPT-4V for multimodal medical diagnosis through case studies covering 17 human body systems across 8 clinical imaging modalities. As the cases show, GPT-4V remains far from clinical usage.</p>
+          <p>RaTEScore is an entity-aware metric for assessing AI-generated medical reports. It emphasizes crucial medical entities such as diagnostic outcomes and anatomical details, is robust to complex medical synonyms, and is sensitive to negation — aligning more closely with human preference than existing metrics.</p>
+          <div class="media-links"><a href="https://angelakeke.github.io/RaTEScore/">Project page</a></div>
         </div>
       </div>
+
+      <details class="more-papers">
+        <summary>Other papers (6)</summary>
+
+        <!-- RadA-BenchPlat -->
+        <div class="pub">
+          <div class="pub-figure"><img src="images/RadABench.png" alt="RadA-BenchPlat benchmark overview" loading="lazy"></div>
+          <div class="pub-body">
+            <div class="pub-meta">
+              <span class="venue">EMNLP Main</span>
+              <span class="year">2026</span>
+            </div>
+            <a href="https://aclanthology.org/2026.emnlp-main.1000/"><span class="pub-title">How Well Can Modern LLMs Act as Agent Cores in Radiology Environments?</span></a>
+            <div class="authors">
+              <a href="https://qiaoyu-zheng.github.io/">Qiaoyu Zheng*</a>,
+              <a href="https://chaoyi-wu.github.io/">Chaoyi Wu*</a>,
+              <span class="me">Weike Zhao</span>,
+              <a href="https://henrychur.github.io/">Pengcheng Qiu</a>,
+              Lisong Dai,
+              <a href="https://annzhanglion.github.io/">Ya Zhang</a>,
+              <a href="https://mediabrain.sjtu.edu.cn/members/">Yanfeng Wang†</a>,
+              <a href="https://weidixie.github.io/">Weidi Xie†</a>
+            </div>
+            <p>We introduce RadA-BenchPlat, a two-layer benchmark for evaluating radiology agents in both synthetic and executable environments, revealing a persistent gap between idealized reasoning and real-world tool execution.</p>
+          </div>
+        </div>
+
+        <!-- PhenoLIP -->
+        <div class="pub">
+          <div class="pub-figure"><img src="images/phenolip.png" alt="PhenoLIP model" loading="lazy"></div>
+          <div class="pub-body">
+            <div class="pub-meta">
+              <span class="venue">ECCV</span>
+              <span class="year">2026</span>
+            </div>
+            <a href="https://doi.org/10.1007/978-3-032-37592-6_7"><span class="pub-title">PhenoLIP: Phenotype Guided Medical Vision-Language Pretraining</span></a>
+            <div class="authors">
+              Cheng Liang,
+              <a href="https://chaoyi-wu.github.io/">Chaoyi Wu</a>,
+              <span class="me">Weike Zhao</span>,
+              <a href="https://annzhanglion.github.io/">Ya Zhang</a>,
+              Yanfeng Wang,
+              <a href="https://weidixie.github.io/">Weidi Xie†</a>
+            </div>
+            <p>PhenoLIP is a medical vision-language model that integrates structured phenotype knowledge to improve medical image analysis, leveraging PhenoKG — a new large-scale knowledge graph of 520K+ image–text pairs linked to 3,000+ phenotypes. On the PhenoBench benchmark, PhenoLIP significantly outperforms existing models.</p>
+          </div>
+        </div>
+
+        <!-- MedSR-Copilot -->
+        <div class="pub">
+          <div class="pub-figure"><img src="images/MedSR.png" alt="MedSR-Copilot workflow" loading="lazy"></div>
+          <div class="pub-body">
+            <div class="pub-meta">
+              <span class="venue">medRxiv</span>
+              <span class="year">2026</span>
+            </div>
+            <a href="https://doi.org/10.64898/2026.07.30.26359375"><span class="pub-title">A PRISMA-Aligned Agentic Framework for Medical Systematic Reviews and Evidence Synthesis</span></a>
+            <div class="authors">
+              Haoming Huang,
+              <a href="https://qiaoyu-zheng.github.io/">Qiaoyu Zheng</a>,
+              <a href="https://henrychur.github.io/">Pengcheng Qiu</a>,
+              <span class="me">Weike Zhao</span>,
+              <a href="https://annzhanglion.github.io/">Ya Zhang</a>,
+              <a href="https://weidixie.github.io/">Weidi Xie</a>,
+              <a href="https://mediabrain.sjtu.edu.cn/members/">Yanfeng Wang†</a>,
+              <a href="https://xiaoman-zhang.github.io/">Xiaoman Zhang†</a>,
+              <a href="https://chaoyi-wu.github.io/">Chaoyi Wu†</a>
+            </div>
+            <p>We introduce MedSR-Copilot, a PRISMA-aligned multi-agent framework that automates medical systematic reviews end-to-end—from literature retrieval and screening to risk-of-bias assessment and evidence synthesis—together with MedSR-Bench for end-to-end evaluation.</p>
+          </div>
+        </div>
+
+        <!-- MedRBench -->
+        <div class="pub">
+          <div class="pub-figure"><img src="images/MedRBench.jpeg" alt="MedRBench evaluation" loading="lazy"></div>
+          <div class="pub-body">
+            <div class="pub-meta">
+              <span class="venue featured">Nature Communications</span>
+              <span class="year">2025</span>
+            </div>
+            <a href="https://www.nature.com/articles/s41467-025-64769-1"><span class="pub-title">Quantifying the reasoning abilities of LLMs on clinical cases</span></a>
+            <div class="authors">
+              <a href="https://henrychur.github.io/">Pengcheng Qiu*</a>,
+              <a href="https://chaoyi-wu.github.io/">Chaoyi Wu*</a>,
+              Shuyu Liu, Yanjie Fan,
+              <span class="me">Weike Zhao</span>,
+              Zhuoxia Chen, Hongfei Gu, Chuanjin Peng,
+              <a href="https://annzhanglion.github.io/">Ya Zhang</a>,
+              <a href="https://mediabrain.sjtu.edu.cn/members/">Yanfeng Wang</a>,
+              <a href="https://weidixie.github.io/">Weidi Xie†</a>
+            </div>
+            <p>We quantitatively evaluate the free-text reasoning abilities of state-of-the-art LLMs, such as DeepSeek-R1 and OpenAI o3-mini, on assessment recommendation, diagnostic decision, and treatment planning.</p>
+          </div>
+        </div>
+
+        <!-- Deep-DxSearch -->
+        <div class="pub">
+          <div class="pub-figure"><img src="images/rag.png" alt="Deep-DxSearch framework" loading="lazy"></div>
+          <div class="pub-body">
+            <div class="pub-meta">
+              <span class="venue">arXiv preprint</span>
+              <span class="year">2025</span>
+            </div>
+            <a href="https://arxiv.org/abs/2508.15746"><span class="pub-title">End-to-End Agentic RAG System Training for Traceable Diagnostic Reasoning</span></a>
+            <div class="authors">
+              <a href="https://github.com/qiaoyu-zheng/">Qiaoyu Zheng</a>,
+              Yuze Sun,
+              <a href="https://chaoyi-wu.github.io/">Chaoyi Wu</a>,
+              <span class="me">Weike Zhao</span>,
+              <a href="https://henrychur.github.io/">Pengcheng Qiu</a>,
+              <a href="https://www.shsmu.edu.cn/english/info/1285/2131.htm">Yongguo Yu</a>,
+              <a href="https://www.researchgate.net/profile/Kun-Sun-19">Kun Sun</a>,
+              Yanfeng Wang,
+              <a href="https://annzhanglion.github.io/">Ya Zhang†</a>,
+              <a href="https://weidixie.github.io/">Weidi Xie†</a>
+            </div>
+            <p>Deep-DxSearch is an end-to-end agentic RAG system trained with reinforcement learning for traceable diagnostic reasoning. Built on a large-scale medical retrieval corpus with tailored rewards, it consistently outperforms prompt-engineering and training-free RAG approaches — achieving substantial gains over GPT-4o, DeepSeek-R1, and other medical frameworks on both common and rare disease diagnosis.</p>
+          </div>
+        </div>
+
+        <!-- GPT-4V -->
+        <div class="pub">
+          <div class="pub-figure"><img src="images/GPT4V_eval.png" alt="GPT-4V medical evaluation" loading="lazy"></div>
+          <div class="pub-body">
+            <div class="pub-meta">
+              <span class="venue">Technical Report</span>
+              <span class="year">2023</span>
+            </div>
+            <a href="https://drive.google.com/file/d/1kPDWgwpv8XlLu5sBuO2mRyylp0PDD6j5/view"><span class="pub-title">Can GPT-4V(ision) Serve Medical Applications? Case Studies on GPT-4V for Multimodal Medical Diagnosis</span></a>
+            <div class="authors">
+              <a href="https://chaoyi-wu.github.io/">Chaoyi Wu*</a>,
+              Jiayu Lei*,
+              <a href="https://github.com/qiaoyu-zheng/">Qiaoyu Zheng*</a>,
+              <span class="me">Weike Zhao*</span>,
+              Weixiong Lin*,
+              <a href="https://xiaoman-zhang.github.io/">Xiaoman Zhang*</a>,
+              Xiao Zhou*, Ziheng Zhao*,
+              <a href="https://annzhanglion.github.io/">Ya Zhang</a>,
+              <a href="https://mediabrain.sjtu.edu.cn/members/">Yanfeng Wang</a>,
+              <a href="https://weidixie.github.io/">Weidi Xie†</a>
+            </div>
+            <p>We evaluate GPT-4V for multimodal medical diagnosis through case studies covering 17 human body systems across 8 clinical imaging modalities. As the cases show, GPT-4V remains far from clinical usage.</p>
+          </div>
+        </div>
+      </details>
     </section>
 
     <section id="beyond">
@@ -551,7 +617,7 @@
     </div>
 
     <footer>
-      © 2026 Weike Zhao · Last updated Sep 2026
+      © 2026 Weike Zhao · Last updated Dec 2026
     </footer>
   </div>
 
