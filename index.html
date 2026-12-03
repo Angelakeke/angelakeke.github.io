@@ -13,16 +13,16 @@
   <link href="https://fonts.googleapis.com/css2?family=Spectral:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
   <style>
     :root {
-      --ink:        #11242e;   /* deep clinical ink */
-      --ink-soft:   #3c5560;
-      --teal:       #0f7c74;   /* clinical teal */
-      --teal-deep:  #0a5a55;
-      --teal-tint:  #e7f3f1;
-      --paper:      #fbfcfc;   /* cool white, not cream */
-      --panel:      #f1f6f5;
-      --line:       #dde7e5;
-      --amber:      #b06e1d;   /* featured-venue badge */
-      --amber-tint: #faf3e6;
+      --ink:        #13243d;   /* deep clinical ink */
+      --ink-soft:   #40536c;
+      --blue:       #215ca2;   /* link blue */
+      --blue-deep:  #17457c;
+      --blue-tint:  #e8f1fc;
+      --paper:      #fbfcff;   /* cool white, not cream */
+      --panel:      #f1f5fb;
+      --line:       #d7e1ef;
+      --featured:      #173e76;   /* featured-venue badge */
+      --featured-tint: #dce9fa;
       --sans: 'IBM Plex Sans', -apple-system, 'Segoe UI', sans-serif;
       --serif: 'Spectral', Georgia, serif;
     }
@@ -39,18 +39,18 @@
       background: var(--paper);
     }
 
-    ::selection { background: var(--teal-tint); color: var(--teal-deep); }
+    ::selection { background: var(--blue-tint); color: var(--blue-deep); }
 
-    a { color: var(--teal); text-decoration: none; transition: color .15s ease; }
-    a:hover { color: var(--teal-deep); text-decoration: underline; text-underline-offset: 3px; }
-    a:focus-visible { outline: 2px solid var(--teal); outline-offset: 2px; border-radius: 2px; }
+    a { color: var(--blue); text-decoration: none; transition: color .15s ease; }
+    a:hover { color: var(--blue-deep); text-decoration: underline; text-underline-offset: 3px; }
+    a:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; border-radius: 2px; }
 
     .wrap { max-width: 980px; margin: 0 auto; padding: 0 24px; }
 
     /* ---------- Nav ---------- */
     nav {
       position: sticky; top: 0; z-index: 100;
-      background: rgba(251, 252, 252, .92);
+      background: rgba(251, 252, 255, .94);
       backdrop-filter: blur(8px);
       border-bottom: 1px solid var(--line);
     }
@@ -62,13 +62,13 @@
       font-family: var(--serif); font-weight: 600; font-size: 1.05rem;
       color: var(--ink); letter-spacing: .01em;
     }
-    .brand:hover { text-decoration: none; color: var(--teal-deep); }
+    .brand:hover { text-decoration: none; color: var(--blue-deep); }
     .nav-links { display: flex; gap: 26px; }
     .nav-links a {
       font-family: var(--sans); font-size: .78rem; letter-spacing: .12em;
       text-transform: uppercase; color: var(--ink-soft);
     }
-    .nav-links a:hover { color: var(--teal); text-decoration: none; }
+    .nav-links a:hover { color: var(--blue); text-decoration: none; }
     .menu-btn { display: none; background: none; border: none; font-size: 1.25rem; color: var(--ink); cursor: pointer; padding: 4px 8px; }
 
     /* ---------- Hero ---------- */
@@ -87,7 +87,7 @@
     .news-list li:last-child { border-bottom: none; }
     .news-list strong { color: var(--ink); font-weight: 600; }
     .news-date {
-      font-family: var(--sans); font-size: .78rem; color: var(--teal);
+      font-family: var(--sans); font-size: .78rem; color: var(--blue);
       flex-shrink: 0; min-width: 62px;
     }
 
@@ -115,16 +115,16 @@
       transition: border-color .15s ease, color .15s ease, background .15s ease;
     }
     .links-row a:hover {
-      border-color: var(--teal); color: var(--teal-deep);
-      background: var(--teal-tint); text-decoration: none;
+      border-color: var(--blue); color: var(--blue-deep);
+      background: var(--blue-tint); text-decoration: none;
     }
-    .links-row i { font-size: .85rem; color: var(--teal); }
+    .links-row i { font-size: .85rem; color: var(--blue); }
 
     .portrait-frame { position: relative; flex-shrink: 0; }
     .portrait-frame::after {
       content: ""; position: absolute; inset: 0;
       transform: translate(10px, 10px);
-      border: 1px solid var(--teal); border-radius: 6px;
+      border: 1px solid var(--blue); border-radius: 6px;
       z-index: 0; pointer-events: none;
     }
     .portrait {
@@ -175,12 +175,12 @@
       font-family: var(--sans); font-size: .78rem; font-weight: 600;
       line-height: 1.35; letter-spacing: .035em; white-space: nowrap;
       padding: 4px 10px; border-radius: 4px;
-      background: var(--teal-tint); color: var(--teal-deep);
-      border: 1px solid rgba(15, 124, 116, .22);
+      background: var(--blue-tint); color: var(--blue-deep);
+      border: 1px solid rgba(33, 92, 162, .24);
     }
     .venue.featured {
-      background: var(--amber-tint); color: var(--amber);
-      border-color: #e6cfa4;
+      background: var(--featured-tint); color: var(--featured);
+      border-color: #a9c3e5;
     }
     .year {
       font-family: var(--sans); font-size: .75rem; font-weight: 500;
@@ -192,14 +192,14 @@
       line-height: 1.4; color: var(--ink); display: inline-block;
       margin-bottom: 8px;
     }
-    a:hover .pub-title { color: var(--teal-deep); }
+    a:hover .pub-title { color: var(--blue-deep); }
 
     .authors { font-size: .88rem; color: var(--ink-soft); margin-bottom: 10px; line-height: 1.7; }
     .authors a { color: var(--ink-soft); border-bottom: 1px dotted var(--line); }
-    .authors a:hover { color: var(--teal-deep); text-decoration: none; border-bottom-color: var(--teal); }
+    .authors a:hover { color: var(--blue-deep); text-decoration: none; border-bottom-color: var(--blue); }
     .me {
-      font-weight: 600; color: var(--teal-deep);
-      border-bottom: 1.5px solid var(--teal);
+      font-weight: 600; color: var(--blue-deep);
+      border-bottom: 1.5px solid var(--blue);
     }
 
     .pub-body > p { font-size: .92rem; color: var(--ink-soft); }
@@ -216,13 +216,13 @@
       background: #fff; color: var(--ink-soft);
     }
     .media-links a:hover {
-      border-color: var(--teal); color: var(--teal-deep);
-      background: var(--teal-tint); text-decoration: none;
+      border-color: var(--blue); color: var(--blue-deep);
+      background: var(--blue-tint); text-decoration: none;
     }
 
     .more-papers { margin-top: 20px; }
-    .more-papers summary { cursor: pointer; color: var(--teal-deep); font-weight: 600; padding: 10px 0; }
-    .more-papers summary:focus-visible { outline: 2px solid var(--teal); outline-offset: 2px; }
+    .more-papers summary { cursor: pointer; color: var(--blue-deep); font-weight: 600; padding: 10px 0; }
+    .more-papers summary:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
 
     /* ---------- Beyond research ---------- */
     .hobby-strip {
@@ -296,7 +296,7 @@
         </div>
 
         <div class="portrait-frame">
-          <img src="images/Weikezhao-2027.png" alt="Portrait of Weike Zhao" class="portrait" width="1276" height="1780">
+          <img src="images/home/Weikezhao-2027.webp" alt="Portrait of Weike Zhao" class="portrait" width="696" height="1038" fetchpriority="high">
         </div>
       </div>
 
@@ -325,7 +325,7 @@
 
       <!-- DeepRare -->
       <div class="pub">
-        <div class="pub-figure"><img src="images/deeprare.png" alt="DeepRare system overview" loading="lazy"></div>
+        <div class="pub-figure"><img src="images/home/deeprare.webp" alt="DeepRare system overview" loading="lazy" width="900" height="559"></div>
         <div class="pub-body">
           <div class="pub-meta">
             <span class="venue featured">Nature</span>
@@ -356,7 +356,7 @@
 
       <!-- SPIDER -->
       <div class="pub">
-        <div class="pub-figure"><img src="images/spider.png" alt="SPIDER framework linking biomedical relations to evidence and study conditions" loading="lazy"></div>
+        <div class="pub-figure"><img src="images/home/spider.webp" alt="SPIDER framework linking biomedical relations to evidence and study conditions" loading="lazy" width="900" height="787"></div>
         <div class="pub-body">
           <div class="pub-meta">
             <span class="venue">bioRxiv preprint</span>
@@ -383,7 +383,7 @@
 
       <!-- ClinGeX -->
       <div class="pub">
-        <div class="pub-figure"><img src="images/clingex.png" alt="ClinGeX clinical genomics workflow and evaluation" loading="lazy"></div>
+        <div class="pub-figure"><img src="images/home/clingex.webp" alt="ClinGeX clinical genomics workflow and evaluation" loading="lazy" width="900" height="824"></div>
         <div class="pub-body">
           <div class="pub-meta">
             <span class="venue">arXiv preprint</span>
@@ -411,7 +411,7 @@
 
       <!-- RP3D-Diag -->
       <div class="pub">
-        <div class="pub-figure"><img src="images/RP3D-Diag.png" alt="RP3D-Diag architecture" loading="lazy"></div>
+        <div class="pub-figure"><img src="images/home/RP3D-Diag.webp" alt="RP3D-Diag architecture" loading="lazy" width="900" height="487"></div>
         <div class="pub-body">
           <div class="pub-meta">
             <span class="venue featured">Nature Communications</span>
@@ -434,7 +434,7 @@
 
       <!-- RaTEScore -->
       <div class="pub">
-        <div class="pub-figure"><img src="./RaTEScore/resources/model.png" alt="RaTEScore metric" loading="lazy"></div>
+        <div class="pub-figure"><img src="images/home/model.webp" alt="RaTEScore metric" loading="lazy" width="900" height="271"></div>
         <div class="pub-body">
           <div class="pub-meta">
             <span class="venue">EMNLP Main</span>
@@ -459,7 +459,7 @@
 
         <!-- RadA-BenchPlat -->
         <div class="pub">
-          <div class="pub-figure"><img src="images/RadABench.png" alt="RadA-BenchPlat benchmark overview" loading="lazy"></div>
+          <div class="pub-figure"><img src="images/home/RadABench.webp" alt="RadA-BenchPlat benchmark overview" loading="lazy" width="900" height="628"></div>
           <div class="pub-body">
             <div class="pub-meta">
               <span class="venue">EMNLP Main</span>
@@ -482,7 +482,7 @@
 
         <!-- PhenoLIP -->
         <div class="pub">
-          <div class="pub-figure"><img src="images/phenolip.png" alt="PhenoLIP model" loading="lazy"></div>
+          <div class="pub-figure"><img src="images/home/phenolip.webp" alt="PhenoLIP model" loading="lazy" width="900" height="441"></div>
           <div class="pub-body">
             <div class="pub-meta">
               <span class="venue">ECCV</span>
@@ -503,7 +503,7 @@
 
         <!-- MedSR-Copilot -->
         <div class="pub">
-          <div class="pub-figure"><img src="images/MedSR.png" alt="MedSR-Copilot workflow" loading="lazy"></div>
+          <div class="pub-figure"><img src="images/home/MedSR.webp" alt="MedSR-Copilot workflow" loading="lazy" width="900" height="672"></div>
           <div class="pub-body">
             <div class="pub-meta">
               <span class="venue">medRxiv</span>
@@ -527,7 +527,7 @@
 
         <!-- MedRBench -->
         <div class="pub">
-          <div class="pub-figure"><img src="images/MedRBench.jpeg" alt="MedRBench evaluation" loading="lazy"></div>
+          <div class="pub-figure"><img src="images/home/MedRBench.webp" alt="MedRBench evaluation" loading="lazy" width="900" height="555"></div>
           <div class="pub-body">
             <div class="pub-meta">
               <span class="venue featured">Nature Communications</span>
@@ -550,7 +550,7 @@
 
         <!-- Deep-DxSearch -->
         <div class="pub">
-          <div class="pub-figure"><img src="images/rag.png" alt="Deep-DxSearch framework" loading="lazy"></div>
+          <div class="pub-figure"><img src="images/home/rag.webp" alt="Deep-DxSearch framework" loading="lazy" width="900" height="915"></div>
           <div class="pub-body">
             <div class="pub-meta">
               <span class="venue">arXiv preprint</span>
@@ -575,7 +575,7 @@
 
         <!-- GPT-4V -->
         <div class="pub">
-          <div class="pub-figure"><img src="images/GPT4V_eval.png" alt="GPT-4V medical evaluation" loading="lazy"></div>
+          <div class="pub-figure"><img src="images/home/GPT4V_eval.webp" alt="GPT-4V medical evaluation" loading="lazy" width="360" height="300"></div>
           <div class="pub-body">
             <div class="pub-meta">
               <span class="venue">Technical Report</span>
